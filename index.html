@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de GitHub - Iniciantes</title>
+   <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>💻 Exercícios de GitHub para Iniciantes</h1>
+        <p>Aprenda a criar, atualizar e enviar seus projetos para o GitHub</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>🧩 Exercício 1 – Criando e Publicando seu Primeiro Repositório</h2>
+            <h3>🎯 Objetivo:</h3>
+            <p>Aprender a criar um repositório local e enviar (<em>push</em>) para o GitHub pela primeira vez.</p>
+
+            <div class="passos">
+                <h3>🪜 Passo a passo:</h3>
+                <ol>
+                    <li>Crie uma pasta chamada <strong>meu_primeiro_projeto</strong>.</li>
+                    <li>Dentro dela, crie o arquivo <strong>index.html</strong> com o seguinte conteúdo:</li>
+                </ol>
+                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Meu Primeiro Projeto&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Olá, GitHub!&lt;/h1&gt;
+    &lt;p&gt;Meu primeiro envio para o repositório remoto.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+                <ol start="3">
+                    <li>Abra o <strong>Git Bash</strong> dentro da pasta e execute:</li>
+                </ol>
+                <pre><code>git init
+git add .
+git commit -m "Meu primeiro commit"</code></pre>
+                <ol start="4">
+                    <li>No site <a href="https://github.com" target="_blank">GitHub.com</a>, crie um novo repositório chamado <strong>meu_primeiro_projeto</strong>.</li>
+                    <li>Conecte e envie os arquivos:</li>
+                </ol>
+                <pre><code>git remote add origin https://github.com/seuusuario/meu_primeiro_projeto.git
+git branch -M main
+git push -u origin main</code></pre>
+                <p>Verifique no GitHub se o arquivo <code>index.html</code> foi publicado corretamente.</p>
+            </div>
+
+            <div class="perguntas">
+                <h3>❓ Perguntas de Compreensão:</h3>
+                <ul>
+                    <li>O que significa o comando <code>git init</code>?</li>
+                    <li>Para que serve o comando <code>git push -u origin main</code>?</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>🧩 Exercício 2 – Atualizando e Enviando Modificações</h2>
+            <h3>🎯 Objetivo:</h3>
+            <p>Aprender a atualizar arquivos locais e sincronizar mudanças com o repositório remoto.</p>
+
+            <div class="passos">
+                <h3>🪜 Passo a passo:</h3>
+                <ol>
+                    <li>Abra o arquivo <strong>index.html</strong> criado anteriormente e adicione:</li>
+                </ol>
+                <pre><code>&lt;p&gt;Agora estou aprendendo a atualizar meu repositório!&lt;/p&gt;</code></pre>
+                <ol start="2">
+                    <li>Salve e execute os comandos abaixo no terminal:</li>
+                </ol>
+                <pre><code>git status
+git add index.html
+git commit -m "Atualizando o conteúdo do site"
+git push</code></pre>
+                <p>Confira no GitHub se as alterações foram atualizadas corretamente.</p>
+            </div>
+
+            <div class="perguntas">
+                <h3>❓ Perguntas de Compreensão:</h3>
+                <ul>
+                    <li>Qual é a função do comando <code>git status</code>?</li>
+                    <li>Por que é importante usar <code>git commit</code> antes de fazer o <code>push</code>?</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>💡 Desenvolvido para aulas de Git e GitHub | Ensino Técnico em Informática</p>
+    </footer>
+</body>
+</html>
